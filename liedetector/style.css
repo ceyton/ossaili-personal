@@ -1,0 +1,30 @@
+:root{--bg:#06100d;--panel:#0b1b16;--line:#1d4a3d;--fg:#e8f3ef;--mute:#a3bab2;--go:#4fd8a4}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font:1.0625rem/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--go);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--go);outline-offset:4px;border-radius:4px}
+img{max-width:100%;height:auto;display:block}
+header,main,footer{max-width:66rem;margin:0 auto;padding:0 1.5rem}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:1.25rem;padding-bottom:1.25rem}
+.brand{display:flex;align-items:center;gap:.7rem;color:var(--fg);font-weight:650;text-decoration:none}
+.brand img{width:36px;border-radius:9px}
+h1,h2{line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(2.3rem,6vw,3.8rem);margin:0 0 1rem}
+h2{font-size:1.5rem;margin:2.5rem 0 .6rem}
+p{margin:0 0 1rem;max-width:62ch}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;padding:2rem 0 3rem}
+.lead{font-size:1.2rem;color:var(--mute)}
+.button{display:inline-block;margin:.5rem 0 1.25rem;padding:.8rem 1.4rem;border-radius:10px;background:var(--go);color:#04110c;font-weight:650;text-decoration:none}
+.button:hover{background:#7be6bd}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.shots img{border:1px solid var(--line);border-radius:18px}
+.shots img+img{margin-top:2.5rem}
+.note{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:1.25rem 1.5rem;margin:1rem 0 3rem}
+.note p:last-child{margin:0}
+ol,ul{padding-left:1.3rem;max-width:62ch}
+li{margin:.4rem 0}
+article{max-width:44rem;padding:1.5rem 0 3rem}
+article h1{font-size:clamp(2rem,5vw,2.8rem)}
+footer{border-top:1px solid var(--line);padding-top:1.5rem;padding-bottom:2.5rem;color:var(--mute);font-size:.95rem;display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
+@media(max-width:48rem){.hero{grid-template-columns:1fr;gap:2rem;padding-top:1rem}}
