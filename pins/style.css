@@ -1,0 +1,69 @@
+@font-face{font-family:"Lilita One";src:url(/pins/lilita.woff2) format("woff2");font-display:swap}
+:root{--bg:#160b45;--panel:#23155f;--line:#46349b;--fg:#f4f1ff;--mute:#c9c0ee;--gold:#ffd84d;--go:#3dcb5f}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font:1.0625rem/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:6px}
+img{max-width:100%;height:auto;display:block}
+header,main,footer,.in{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+main.wide{max-width:none;padding:0}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:1.1rem;padding-bottom:1.1rem}
+.brand,h1,h2,h3,.button,summary{font-family:"Lilita One",ui-rounded,system-ui,sans-serif;font-weight:400}
+.brand{display:flex;align-items:center;gap:.7rem;color:var(--fg);font-size:1.35rem;text-decoration:none}
+.brand img{width:36px;border-radius:9px}
+h1,h2,h3{line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6.6vw,4.6rem);margin:0 0 1rem}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 .8rem}
+h3{font-size:1.3rem;margin:0 0 .3rem}
+p{margin:0 0 1rem;max-width:62ch}
+.lead{font-size:1.2rem;color:var(--fg)}
+.button{display:inline-block;margin:.4rem 0 1.2rem;padding:.75rem 1.6rem .85rem;border-radius:14px;background:var(--go);box-shadow:0 5px 0 #1f7f38;color:#04210c;font-size:1.3rem;text-decoration:none}
+.button:hover{background:#5fe07e}
+.button:active{transform:translateY(4px);box-shadow:0 1px 0 #1f7f38}
+
+/* The game's light rays, centred behind the target */
+.top{position:relative;overflow:hidden;background:linear-gradient(#1f6fb4,#1c3f8f 55%,var(--bg))}
+.top::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 73% 42%,rgb(255 255 255/.1) 0 11.25deg,transparent 0 22.5deg);-webkit-mask:linear-gradient(#000 40%,transparent 95%);mask:linear-gradient(#000 40%,transparent 95%)}
+.top>*{position:relative}
+.top header a:not(.brand){color:var(--fg)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding-bottom:2rem}
+.play{text-align:center}
+.play canvas{display:block;width:100%;max-width:27.5rem;margin:0 auto;aspect-ratio:440/600;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.play p{min-height:1.7em;margin:0 auto;font-weight:650}
+
+section{padding:3.5rem 0}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin:0;padding:0;list-style:none}
+.shots img{border:1px solid var(--line);border-radius:18px;margin-bottom:.8rem}
+.shots p{color:var(--mute);font-size:1rem;line-height:1.5;margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+dl{margin:0}
+dt{font-weight:700}
+dd{margin:0 0 .9rem;color:var(--mute)}
+.bosses{background:var(--panel);border-block:1px solid var(--line)}
+.bosses ul{display:grid;grid-template-columns:repeat(8,1fr);gap:1rem;margin:1.8rem 0 0;padding:0;list-style:none;text-align:center}
+.bosses li{font-size:.95rem;font-weight:650;line-height:1.3}
+.bosses img{margin:0 auto .5rem;width:100%;max-width:7.5rem}
+details{border-top:1px solid var(--line);padding:1rem 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-size:1.2rem;cursor:pointer}
+details p{margin:.6rem 0 0;color:var(--mute)}
+.end{text-align:center;padding-bottom:4rem}
+.end p{margin-inline:auto}
+
+article{max-width:44rem;padding:1.5rem 0 3rem}
+article h1{font-size:clamp(2rem,5vw,2.9rem)}
+article h2{font-size:1.55rem;margin:2.4rem 0 .6rem}
+article ul{padding-left:1.3rem}
+article li{margin:.4rem 0}
+footer{border-top:1px solid var(--line);padding-top:1.5rem;padding-bottom:2.5rem;color:var(--mute);font-size:.95rem;display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
+@media(max-width:52rem){
+.hero,.split{grid-template-columns:1fr}
+.hero{gap:1rem}
+.split{gap:2rem}
+.top::before{background:repeating-conic-gradient(from 0deg at 50% 66%,rgb(255 255 255/.1) 0 11.25deg,transparent 0 22.5deg)}
+.play canvas{max-width:21rem}
+.shots{grid-template-columns:repeat(2,1fr)}
+.bosses ul{grid-template-columns:repeat(4,1fr)}
+section{padding:2.75rem 0}
+}
