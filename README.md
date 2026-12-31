@@ -16,6 +16,15 @@ is in github.com/ceyton/pins. When it gains or loses features, bosses or data
 collection, update both pages here, with the questions repeated in the JSON-LD
 of `pins/index.html`. `pins/try.js` is the small round played on the page.
 
+`blackscreen/` is served at https://ossaili.com/blackscreen/, with its privacy
+policy at https://ossaili.com/blackscreen/privacy/. The app is in
+github.com/ceyton/BlackScreen. When version 1.6 is on Google Play, remove the
+note about it under the screenshots. When the app's features or data collection
+change, update both pages, with the questions repeated in the JSON-LD.
+
+blackscreen.ossaili.com is the app's older address, still used by its Google Play
+listing. `nginx.conf` redirects it here, except `/app-ads.txt`, which it serves.
+
 `app-ads.txt` must stay at the root. AdMob reads it at https://ossaili.com/app-ads.txt
 to verify the apps whose Google Play listing names this website.
 
