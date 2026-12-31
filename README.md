@@ -9,3 +9,14 @@ https://ossaili.com/liedetector/privacy/ (used by the Google Play listing).
 `sirralkalam/` is served at https://ossaili.com/sirralkalam/, with its privacy
 policy at https://ossaili.com/sirralkalam/privacy/ (for the Google Play listing).
 When the game is on Google Play, replace the "قريبًا" badge with the store link.
+
+`pins/` is served at https://ossaili.com/pins/, with its privacy policy at
+https://ossaili.com/pins/privacy/ (for the Google Play listing). The game itself
+is in github.com/ceyton/pins. When it gains or loses features, bosses or data
+collection, update both pages here, with the questions repeated in the JSON-LD
+of `pins/index.html`. `pins/try.js` is the small round played on the page.
+
+`app-ads.txt` must stay at the root. AdMob reads it at https://ossaili.com/app-ads.txt
+to verify the apps whose Google Play listing names this website.
+
+New pages also go in `sitemap.xml`, and new files and folders in the `Dockerfile`.
