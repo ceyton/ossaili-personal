@@ -8,4 +8,5 @@ COPY liedetector /usr/share/nginx/html/liedetector
 COPY sirralkalam /usr/share/nginx/html/sirralkalam
 COPY pins /usr/share/nginx/html/pins
 COPY blackscreen /usr/share/nginx/html/blackscreen
+COPY accessview /usr/share/nginx/html/accessview
 EXPOSE 80
